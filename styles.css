@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: '標楷體', 'KaiTi', 'STKaiti', serif;
+}
+
+body {
+    font-family: '標楷體', 'KaiTi', 'STKaiti', serif;
+    background-image: url('images/background 4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #333;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+.main-layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1600px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.countdown-calendar {
+    width: 280px;
+    background: #fff;
+    border: 6px solid #8B0000;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+    flex-shrink: 0;
+}
+
+.calendar-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+.calendar-subtitle {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.countdown-display {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.countdown-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    background: linear-gradient(to bottom, #ffffff 0%, #fff8f8 100%);
+    border: 2px solid #8B0000;
+    border-radius: 4px;
+}
+
+.countdown-number {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #8B0000;
+    min-width: 55px;
+    text-align: center;
+}
+
+.countdown-label {
+    font-size: 1rem;
+    color: #8B0000;
+    font-weight: bold;
+}
+
+.container {
+    flex: 1;
+    max-width: 800px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.title {
+    text-align: center;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+#new-todo {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    font-family: '標楷體', 'KaiTi', 'STKaiti', serif;
+}
+
+#description {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    font-family: '標楷體', 'KaiTi', 'STKaiti', serif;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid #000;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    align-self: flex-end;
+    transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.todo-list-container {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.todo-item:hover {
+    background-color: #f0f0f0;
+}
+
+.todo-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.todo-item-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.todo-title {
+    font-size: 1rem;
+    color: #333;
+}
+
+.todo-description {
+    font-size: 0.9rem;
+    color: #666;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 3px;
+    border: 1px solid #e0e0e0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    display: none;
+}
+
+.todo-description.expanded {
+    display: block;
+}
+
+.delete-btn {
+    padding: 8px 15px;
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+.cost-section {
+    width: 300px;
+    background: #fff;
+    border: 2px solid #8B0000;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+    flex-shrink: 0;
+}
+
+.cost-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.cost-header label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#cost-item,
+#cost-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    font-family: '標楷體', 'KaiTi', 'STKaiti', serif;
+}
+
+.add-cost-btn {
+    padding: 10px;
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-cost-btn:hover {
+    background-color: #A00000;
+}
+
+.cost-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cost-total-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cost-total-display:hover {
+    background-color: #f0f0f0;
+}
+
+.cost-icon {
+    font-size: 1.5rem;
+}
+
+.cost-total-text {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.cost-details {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.cost-details.expanded {
+    display: flex;
+}
+
+.cost-detail-item {
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.total-cost-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #8B0000;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.total-cost-label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.total-cost-amount {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #8B0000;
+}
+
+@media (max-width: 1200px) {
+    .main-layout {
+        flex-direction: column;
+    }
+    
+    .countdown-calendar,
+    .cost-section {
+        position: relative;
+        top: 0;
+        width: 100%;
+    }
+}
